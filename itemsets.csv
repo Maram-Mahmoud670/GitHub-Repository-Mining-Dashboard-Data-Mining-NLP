@@ -1,0 +1,105 @@
+support,itemsets
+0.029,frozenset({'php'})
+0.209,frozenset({'python'})
+0.03333333333333333,frozenset({'docker'})
+0.09866666666666667,frozenset({'go'})
+0.20766666666666667,frozenset({'javascript'})
+0.12933333333333333,frozenset({'typescript'})
+0.10433333333333333,frozenset({'hacktoberfest'})
+0.036333333333333336,frozenset({'rust'})
+0.025,frozenset({'kubernetes'})
+0.019666666666666666,frozenset({'security'})
+0.01,frozenset({'containers'})
+0.011666666666666667,frozenset({'testing'})
+0.037333333333333336,frozenset({'html'})
+0.012,frozenset({'http'})
+0.03333333333333333,frozenset({'shell'})
+0.041,frozenset({'deep-learning'})
+0.041,frozenset({'machine-learning'})
+0.012333333333333333,frozenset({'data-science'})
+0.012,frozenset({'ai'})
+0.010333333333333333,frozenset({'artificial-intelligence'})
+0.025666666666666667,frozenset({'pytorch'})
+0.051666666666666666,frozenset({'c++'})
+0.043333333333333335,frozenset({'android'})
+0.027333333333333334,frozenset({'ios'})
+0.015333333333333332,frozenset({'tensorflow'})
+0.027,frozenset({'swift'})
+0.018,frozenset({'database'})
+0.01,frozenset({'objective-c'})
+0.013333333333333334,frozenset({'markdown'})
+0.03233333333333333,frozenset({'c#'})
+0.01,frozenset({'compiler'})
+0.04,frozenset({'nodejs'})
+0.012,frozenset({'redis'})
+0.010666666666666666,frozenset({'vim'})
+0.010666666666666666,frozenset({'bash'})
+0.010333333333333333,frozenset({'vuejs'})
+0.07266666666666667,frozenset({'java'})
+0.024,frozenset({'macos'})
+0.010666666666666666,frozenset({'video'})
+0.011666666666666667,frozenset({'laravel'})
+0.015333333333333332,frozenset({'electron'})
+0.015,frozenset({'mysql'})
+0.014333333333333333,frozenset({'postgresql'})
+0.024333333333333332,frozenset({'windows'})
+0.034666666666666665,frozenset({'vue'})
+0.012333333333333333,frozenset({'node'})
+0.011333333333333334,frozenset({'open-source'})
+0.010333333333333333,frozenset({'chatgpt'})
+0.028,frozenset({'linux'})
+0.011,frozenset({'command-line'})
+0.011666666666666667,frozenset({'graphql'})
+0.010666666666666666,frozenset({'python3'})
+0.013333333333333334,frozenset({'ui'})
+0.06533333333333333,frozenset({'react'})
+0.025,frozenset({'css'})
+0.020666666666666667,frozenset({'framework'})
+0.033666666666666664,frozenset({'c'})
+0.02033333333333333,frozenset({'cli'})
+0.011,frozenset({'angular'})
+0.015333333333333332,frozenset({'cpp'})
+0.014666666666666666,frozenset({'ruby'})
+0.013333333333333334,frozenset({'api'})
+0.012666666666666666,frozenset({'kotlin'})
+0.013,frozenset({'react-native'})
+0.017333333333333333,frozenset({'web'})
+0.011,frozenset({'c-plus-plus'})
+0.012666666666666666,frozenset({'sql'})
+0.013333333333333334,frozenset({'cross-platform'})
+0.013666666666666667,frozenset({'json'})
+0.015666666666666666,frozenset({'terminal'})
+0.011333333333333334,"frozenset({'docker', 'go'})"
+0.014,"frozenset({'go', 'hacktoberfest'})"
+0.03833333333333333,"frozenset({'javascript', 'typescript'})"
+0.023666666666666666,"frozenset({'javascript', 'hacktoberfest'})"
+0.02033333333333333,"frozenset({'typescript', 'hacktoberfest'})"
+0.015333333333333332,"frozenset({'python', 'hacktoberfest'})"
+0.011333333333333334,"frozenset({'docker', 'kubernetes'})"
+0.01633333333333333,"frozenset({'go', 'kubernetes'})"
+0.013666666666666667,"frozenset({'javascript', 'html'})"
+0.03233333333333333,"frozenset({'deep-learning', 'python'})"
+0.021666666666666667,"frozenset({'deep-learning', 'machine-learning'})"
+0.028333333333333332,"frozenset({'python', 'machine-learning'})"
+0.016666666666666666,"frozenset({'deep-learning', 'python', 'machine-learning'})"
+0.010666666666666666,"frozenset({'data-science', 'python'})"
+0.024666666666666667,"frozenset({'pytorch', 'python'})"
+0.015333333333333332,"frozenset({'deep-learning', 'pytorch'})"
+0.014666666666666666,"frozenset({'deep-learning', 'pytorch', 'python'})"
+0.019,"frozenset({'java', 'android'})"
+0.012333333333333333,"frozenset({'ios', 'android'})"
+0.013,"frozenset({'tensorflow', 'python'})"
+0.011666666666666667,"frozenset({'ios', 'swift'})"
+0.028666666666666667,"frozenset({'nodejs', 'javascript'})"
+0.015333333333333332,"frozenset({'nodejs', 'typescript'})"
+0.010333333333333333,"frozenset({'linux', 'macos'})"
+0.010666666666666666,"frozenset({'laravel', 'php'})"
+0.013,"frozenset({'linux', 'windows'})"
+0.016666666666666666,"frozenset({'javascript', 'vue'})"
+0.011,"frozenset({'vue', 'typescript'})"
+0.01,"frozenset({'python3', 'python'})"
+0.03833333333333333,"frozenset({'react', 'javascript'})"
+0.037333333333333336,"frozenset({'react', 'typescript'})"
+0.015,"frozenset({'react', 'javascript', 'typescript'})"
+0.014333333333333333,"frozenset({'css', 'javascript'})"
+0.010333333333333333,"frozenset({'css', 'html'})"
